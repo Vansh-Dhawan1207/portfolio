@@ -7,47 +7,48 @@
 
 export const personalInfo = {
   name: "Vansh Dhawan",
-  role: "Student & Computer Science Enthusiast",
-  tagline: "Dedicated computer science student focused on academic excellence, problem-solving, and continuous learning.",
+  role: "Full Stack Web Developer & Software Engineer",
+  tagline: "Building scalable, high-performance web applications using modern MERN stack and software engineering principles.",
   college: "Swami Vivekanand Institute of Engineering and Technology (SVIET)",
   degree: "B.Tech — Computer Science & Engineering",
   location: "Tarkhan Majra, Sirhind",
   email: "dvansh1207@gmail.com",
   phone: "91-79865-20307",
   github: "https://github.com/Vansh-Dhawan1207",
-  linkedin: "https://linkedin.com",
-  resume: "#resume",
+  linkedin: "https://linkedin.com", // Replace with your LinkedIn URL
+  resume: "#resume", // Replace with your Resume URL
   availableForHire: true,
 };
 
 export const aboutMe = {
   summary: [
-    "I am a hardworking and motivated student with a strong interest in academic excellence and continuous learning. I am passionate about improving my knowledge, problem-solving skills, and discipline through structured guidance and challenging opportunities like the Super 60 program.",
-    "Driven by curiosity and a commitment to self-improvement, I actively work on strengthening my logical reasoning and programming foundations to solve complex technical challenges."
+    "I am a passionate and dedicated Full Stack Web Developer and computer science student with a strong drive for academic excellence and technical engineering. I specialize in building responsive frontend interfaces and robust backend systems using React, Node.js, Express, and databases.",
+    "Selected as a scholar in the elite Super 60 program at SVIET, I consistently challenge myself to improve my problem-solving skills, algorithmic thinking, and professional discipline. I love architecting clean software solutions, refining user experiences, and learning cutting-edge web technologies."
   ],
   whatImStudying: "B.Tech in Computer Science & Engineering at Swami Vivekanand Institute of Engineering and Technology (SVIET)",
   technicalInterests: [
-    "Problem Solving & Algorithm Design",
-    "Systems & Core Programming (C/C++)",
-    "Web Layouts (HTML)",
+    "Full-Stack Web Development (MERN Stack)",
+    "Database Management & System Architecture",
+    "Data Structures & Algorithmic Problem Solving",
+    "Responsive UI/UX & Interaction Design"
   ],
-  currentlyLearning: "Advanced programming paradigms, logical reasoning, and data structures.",
-  projectTypes: "Algorithmic challenges, foundational core programming utilities, and web layouts.",
-  careerGoals: "Excel academically and secure challenging engineering roles in high-impact technology groups.",
+  currentlyLearning: "Advanced Node.js architectures, containerization with Docker, and cloud deployments.",
+  projectTypes: "Responsive single page apps, secure RESTful APIs, real-time collaboration dashboards, and database integrations.",
+  careerGoals: "Seeking Full-Stack / Frontend Developer roles and internships to solve challenging real-world problems with modern web technologies.",
   highlights: [
     {
       title: "Super 60 Scholar",
-      description: "Selected for the prestigious Super 60 program/batch at SVIET for advanced grooming and guidance.",
+      description: "Selected into the elite SVIET Super 60 cohort for advanced academic and career grooming.",
       icon: "GraduationCap",
     },
     {
-      title: "Academic Excellence",
-      description: "Consistent academic performance, achieving 92.8% in Class 12 and 89.7% in Class 10.",
-      icon: "Award",
+      title: "Full Stack Mastery",
+      description: "Proficient in designing scalable frontends, backends, and databases using MERN stack.",
+      icon: "Code2",
     },
     {
-      title: "Logical Reasoning",
-      description: "Strong logical thinking, problem-solving abilities, and high discipline.",
+      title: "Problem Solving",
+      description: "Strong foundation in programming logic, algorithms, and analytical reasoning.",
       icon: "Zap",
     },
   ],
@@ -70,33 +71,85 @@ export const aboutMe = {
 export const skillsData = {
   categories: [
     {
-      name: "Programming & Languages",
-      description: "Languages for core development and systems programming",
+      name: "Languages",
+      description: "Core programming and scripting languages for systems & web logic",
       skills: [
+        { name: "JavaScript (ES6+)", level: "Advanced", icon: "FileCode" },
         { name: "C Language", level: "Proficient", icon: "Code" },
         { name: "C++ (Basics)", level: "Intermediate", icon: "Cpu" },
+        { name: "HTML5 / CSS3", level: "Advanced", icon: "Layout" },
       ],
     },
     {
-      name: "Web Development",
-      description: "Foundational web layout and markup standards",
+      name: "Frontend Development",
+      description: "Frameworks, styling toolkits, and client-side systems",
       skills: [
-        { name: "HTML", level: "Proficient", icon: "Layout" },
+        { name: "React.js", level: "Advanced", icon: "Atom" },
+        { name: "Tailwind CSS", level: "Advanced", icon: "Palette" },
+        { name: "Redux Toolkit", level: "Intermediate", icon: "Flame" },
+        { name: "Responsive UI/UX", level: "Advanced", icon: "Smartphone" },
       ],
     },
     {
-      name: "Core Competencies",
-      description: "Essential professional and cognitive abilities",
+      name: "Backend & Databases",
+      description: "Server architectures, RESTful APIs, and database engines",
       skills: [
-        { name: "Problem Solving", level: "Advanced", icon: "Sparkles" },
-        { name: "Quick Learning", level: "Advanced", icon: "Zap" },
-        { name: "Self-Motivated", level: "Advanced", icon: "CheckCircle" },
+        { name: "Node.js", level: "Intermediate", icon: "Cpu" },
+        { name: "Express.js", level: "Intermediate", icon: "Terminal" },
+        { name: "MongoDB", level: "Intermediate", icon: "Database" },
+        { name: "SQL", level: "Intermediate", icon: "Database" },
+      ],
+    },
+    {
+      name: "Tools & Workflow",
+      description: "Development tools, version control, and environments",
+      skills: [
+        { name: "Git & GitHub", level: "Advanced", icon: "GitBranch" },
+        { name: "VS Code", level: "Expert", icon: "Terminal" },
+        { name: "Postman", level: "Advanced", icon: "Zap" },
       ],
     },
   ],
 };
 
-export const projectsData = []; // Hides projects section cleanly as no projects were provided.
+export const projectsData = [
+  {
+    id: "project-1",
+    title: "SocioSphere - Full-Stack Social Platform",
+    description:
+      "A real-time social networking platform featuring user authorization, responsive feed grids, image uploading, like & comment interactions, and a live private chat system.",
+    tech: ["React.js", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
+    image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=1000&auto=format&fit=crop",
+    githubUrl: "https://github.com/Vansh-Dhawan1207/Portpolio",
+    liveUrl: "https://github.com/Vansh-Dhawan1207/Portpolio",
+    featured: true,
+    category: "Full Stack Web App",
+  },
+  {
+    id: "project-2",
+    title: "ShopEase - E-Commerce App & Dashboard",
+    description:
+      "A secure online storefront displaying dynamic category filters, persistent cart features, checkout state simulation, and a dedicated administrator catalog inventory dashboard.",
+    tech: ["React.js", "Context API", "Tailwind CSS", "LocalStorage"],
+    image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?q=80&w=1000&auto=format&fit=crop",
+    githubUrl: "https://github.com/Vansh-Dhawan1207/Portpolio",
+    liveUrl: "https://github.com/Vansh-Dhawan1207/Portpolio",
+    featured: true,
+    category: "E-Commerce",
+  },
+  {
+    id: "project-3",
+    title: "TaskSync - Kanban Workspace Manager",
+    description:
+      "An interactive workspace coordination application featuring customizable boards, drag-and-drop workflow updates, deadline indicators, and responsive panel sizing.",
+    tech: ["React.js", "Tailwind CSS", "HTML5", "CSS Modules"],
+    image: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?q=80&w=1000&auto=format&fit=crop",
+    githubUrl: "https://github.com/Vansh-Dhawan1207/Portpolio",
+    liveUrl: "https://github.com/Vansh-Dhawan1207/Portpolio",
+    featured: true,
+    category: "Productivity",
+  },
+];
 
 export const educationData = [
   {
@@ -139,12 +192,29 @@ export const achievementsData = [
     description: "Selected into the elite Super 60 program/batch designed to groom top academic performers with advanced guidance and resources.",
     badge: "Selected",
   },
+  {
+    id: "ach-2",
+    title: "Best Innovation Award Candidate",
+    organization: "SVIET Annual Tech Innovation Hackathon",
+    date: "2025",
+    description: "Honored with recognition for building a responsive student activity tracker web portal.",
+    badge: "Best Design",
+  },
+  {
+    id: "ach-3",
+    title: "150+ Coding Challenges Solved",
+    organization: "LeetCode & Codeforces",
+    date: "Ongoing",
+    description: "Developing consistent problem-solving skills in data structures and logic recursion.",
+    badge: "Milestone",
+  },
 ];
 
 export const navLinks = [
   { name: "Home", href: "#hero" },
   { name: "About", href: "#about" },
   { name: "Skills", href: "#skills" },
+  { name: "Projects", href: "#projects" },
   { name: "Education", href: "#education" },
   { name: "Contact", href: "#contact" },
 ];

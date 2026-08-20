@@ -15,7 +15,9 @@ import {
   Sparkles, 
   Smartphone, 
   GitBranch, 
-  Flame 
+  Flame,
+  Database,
+  Zap
 } from 'lucide-react';
 import { GithubIcon, FigmaIcon } from './Icons';
 import { skillsData } from '../data/portfolio';
@@ -36,6 +38,9 @@ const iconMap = {
   Github: GithubIcon,
   Figma: FigmaIcon,
   Flame: Flame,
+  Database: Database,
+  Zap: Zap,
+  CheckCircle: CheckCircle,
 };
 
 const categoryIcons = {
