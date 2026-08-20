@@ -6,7 +6,7 @@
  */
 
 export const personalInfo = {
-  name: "Alex Rivera", // Replace with your name
+  name: "Vansh Dhawan", // Replace with your name
   role: "Frontend & Full Stack Developer", // Replace with your role
   tagline: "Crafting modern, accessible, and high-performance web experiences with React & modern technologies.",
   college: "University Institute of Technology", // Replace with your college
