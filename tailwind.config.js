@@ -8,21 +8,21 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: '#030712',
+        background: '#080D1A',
         surface: {
-          DEFAULT: '#080c14',
-          light: '#0f172a',
-          card: 'rgba(8, 12, 20, 0.75)',
+          DEFAULT: '#0D1424',
+          light: '#111A2E',
+          card: 'rgba(17, 26, 46, 0.75)',
         },
         accent: {
-          blue: '#3b82f6',
-          indigo: '#6366f1',
-          cyan: '#06b6d4',
+          blue: '#3B82F6',
+          indigo: '#60A5FA',
+          cyan: '#60A5FA',
         }
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
-        heading: ['Inter', 'sans-serif'],
+        heading: ['Space Grotesk', 'sans-serif'],
         mono: ['JetBrains Mono', 'monospace'],
       },
       boxShadow: {

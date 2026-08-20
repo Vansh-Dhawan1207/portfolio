@@ -9,8 +9,9 @@
   }
   
   body {
-    background-color: #050507;
-    color: #e2e8f0;
+    background-color: #080D1A;
+    color: #F8FAFC;
+    font-family: 'Inter', sans-serif;
   }
 
   /* Custom subtle scrollbar */
@@ -18,43 +19,43 @@
     width: 6px;
   }
   ::-webkit-scrollbar-track {
-    background: #050507;
+    background: #080D1A;
   }
   ::-webkit-scrollbar-thumb {
-    background: #121726;
+    background: #1E293B;
     border-radius: 3px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #1c243a;
+    background: #3B82F6;
   }
 }
 
 @layer utilities {
   .glass-panel {
-    background: rgba(10, 13, 22, 0.7);
+    background: rgba(17, 26, 46, 0.7);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.04);
+    border: 1px solid #1E293B;
   }
   
   .glass-panel-hover {
     transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   }
   .glass-panel-hover:hover {
-    background: rgba(14, 19, 32, 0.85);
-    border-color: rgba(0, 102, 255, 0.35);
-    transform: translateY(-2px);
-    box-shadow: 0 12px 24px -12px rgba(0, 102, 255, 0.25);
+    background: rgba(17, 26, 46, 0.85);
+    border-color: rgba(59, 130, 246, 0.35);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -12px rgba(59, 130, 246, 0.25);
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, #ffffff 30%, #bfdbfe 70%, #0066ff 100%);
+    background: linear-gradient(135deg, #F8FAFC 30%, #94A3B8 70%, #3B82F6 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
   .text-gradient-cyan {
-    background: linear-gradient(135deg, #60a5fa 0%, #0066ff 100%);
+    background: linear-gradient(135deg, #60A5FA 0%, #3B82F6 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
@@ -62,11 +63,174 @@
   .bg-grid-pattern {
     background-size: 40px 40px;
     background-image: 
-      linear-gradient(to right, rgba(255, 255, 255, 0.012) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(255, 255, 255, 0.012) 1px, transparent 1px);
+      linear-gradient(to right, rgba(255, 255, 255, 0.008) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.008) 1px, transparent 1px);
   }
 
   .bg-radial-glow {
-    background: radial-gradient(circle at 50% 0%, rgba(0, 102, 255, 0.06) 0%, rgba(0, 102, 255, 0.01) 60%, transparent 85%);
+    background: radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.04) 0%, rgba(59, 130, 246, 0.005) 60%, transparent 85%);
   }
+}
+
+/* Premium Typography & Fonts Mapping */
+.font-heading {
+  font-family: 'Space Grotesk', 'Inter', sans-serif !important;
+  letter-spacing: -0.02em !important;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+/* Uniform Section Spacing */
+section {
+  padding-top: 80px !important;
+  padding-bottom: 80px !important;
+}
+
+@media (min-width: 768px) {
+  section {
+    padding-top: 100px !important;
+    padding-bottom: 100px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  section {
+    padding-top: 60px !important;
+    padding-bottom: 60px !important;
+  }
+}
+
+/* Premium Elevating Cards & Glass panels */
+.glass-panel {
+  background-color: #111A2E !important;
+  border-color: #1E293B !important;
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.glass-panel-hover:hover {
+  background-color: #15223c !important;
+  border-color: rgba(59, 130, 246, 0.45) !important;
+  transform: translateY(-4px) !important;
+  box-shadow: 0 12px 30px rgba(8, 13, 26, 0.5), 0 0 15px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* Premium Button Overrides */
+button, a.inline-flex {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+/* Primary Button Styling */
+.bg-blue-600,
+.bg-gradient-to-r {
+  background: #3B82F6 !important;
+  border: 1px solid rgba(96, 165, 250, 0.1) !important;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.bg-blue-600:hover,
+.bg-gradient-to-r:hover {
+  background: #2563eb !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3) !important;
+}
+
+/* Secondary Button Styling */
+.bg-\[\#0e1324\]\/50,
+.bg-\[\#0e1324\],
+.bg-slate-900 {
+  background-color: #111A2E !important;
+  border: 1px solid #1E293B !important;
+}
+
+.bg-\[\#0e1324\]\/50:hover,
+.bg-\[\#0e1324\]:hover,
+.bg-slate-900:hover {
+  border-color: #3B82F6 !important;
+  background-color: #15223c !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Profile Image Glow & Hover */
+.w-40.h-40 {
+  border-color: #1E293B !important;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.1) !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.w-40.h-40:hover {
+  transform: scale(1.03) !important;
+  border-color: #3B82F6 !important;
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.25) !important;
+}
+
+/* Headings Line Indicator */
+.w-12.h-1 {
+  background: #3B82F6 !important;
+  background: linear-gradient(to right, #3B82F6, #60A5FA) !important;
+  height: 3px !important;
+  width: 32px !important;
+  border-radius: 9999px !important;
+}
+
+/* Contact Inputs Styling */
+input, textarea {
+  background-color: #0D1424 !important;
+  border: 1px solid #1E293B !important;
+  color: #F8FAFC !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+input:focus, textarea:focus {
+  border-color: #3B82F6 !important;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15) !important;
+  outline: none !important;
+}
+
+/* Navbar Elevation & Hover */
+header.bg-background\/80 {
+  background-color: rgba(8, 13, 26, 0.85) !important;
+  border-bottom: 1px solid rgba(30, 41, 59, 0.6) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+}
+
+/* Desktop nav link underlines */
+nav a {
+  position: relative;
+  transition: color 0.25s ease !important;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: #3B82F6;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: translateX(-50%);
+}
+
+nav a:hover::after {
+  width: 16px;
+}
+
+/* Skills technology badges default hover state */
+.flex.items-center.gap-2.px-3\.5.py-2.rounded-xl {
+  background-color: #111A2E !important;
+  border-color: #1E293B !important;
+  transition: all 0.25s ease !important;
+}
+
+.flex.items-center.gap-2.px-3\.5.py-2.rounded-xl:hover {
+  border-color: #3B82F6 !important;
+  background-color: #15223c !important;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.1) !important;
 }
