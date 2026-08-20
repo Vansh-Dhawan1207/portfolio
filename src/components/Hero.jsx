@@ -43,7 +43,7 @@ export default function Hero() {
             {/* Greeting & Name */}
             <div className="space-y-3">
               <h1 className="text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white leading-none">
-                I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-450 via-indigo-400 to-cyan-400 drop-shadow-sm">{personalInfo.name}</span>
+                I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 via-indigo-400 to-cyan-400 drop-shadow-sm">{personalInfo.name}</span>
               </h1>
               <p className="text-lg sm:text-xl font-mono text-blue-400 font-semibold tracking-wide flex items-center gap-2">
                 <Terminal className="w-4 h-4 inline text-cyan-400" />
@@ -78,7 +78,7 @@ export default function Hero() {
               {/* View Projects */}
               <button
                 onClick={() => scrollToSection('projects')}
-                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 shadow-lg shadow-indigo-650/20 hover:shadow-indigo-650/30 transition-all duration-200 group text-sm cursor-pointer"
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 shadow-lg shadow-indigo-600/20 hover:shadow-indigo-600/30 transition-all duration-200 group text-sm cursor-pointer"
               >
                 <span>View My Projects</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
