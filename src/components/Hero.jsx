@@ -139,11 +139,22 @@ export default function Hero() {
 
                 {/* Styled Professional Avatar Graphic */}
                 <div className="w-40 h-40 rounded-full bg-slate-900 border-2 border-slate-800/80 flex items-center justify-center overflow-hidden mb-4 mt-4 shadow-inner relative group-hover:border-blue-600/40 transition-all duration-300">
+                  <img 
+                    src="/profile.jpg" 
+                    alt="Vansh Dhawan" 
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    onError={(e) => {
+                      e.target.style.display = 'none';
+                      const fallback = e.target.nextSibling;
+                      if (fallback) fallback.classList.remove('hidden');
+                    }}
+                  />
+                  {/* SVG Fallback */}
                   <svg 
                     viewBox="0 0 100 100" 
                     fill="none" 
                     xmlns="http://www.w3.org/2000/svg" 
-                    className="w-28 h-28 text-slate-500 mt-4 group-hover:scale-105 transition-transform duration-500"
+                    className="hidden w-28 h-28 text-slate-500 mt-4 group-hover:scale-105 transition-transform duration-500"
                   >
                     <path 
                       d="M50 50C59.3888 50 67 42.3888 67 33C67 23.6112 59.3888 16 50 16C40.6112 16 33 23.6112 33 33C33 42.3888 40.6112 50 50 50Z" 
