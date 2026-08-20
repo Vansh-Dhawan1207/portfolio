@@ -63,7 +63,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 relative overflow-hidden bg-[#050507]">
+    <section id="contact" className="py-24 relative overflow-hidden bg-surface">
       {/* Background Accent Glow */}
       <div className="absolute bottom-10 left-1/2 -translate-x-1/2 w-[600px] h-[350px] bg-blue-600/5 rounded-full blur-3xl pointer-events-none -z-10" />
 

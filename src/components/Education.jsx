@@ -49,7 +49,7 @@ export default function Education() {
                 <div key={edu.id} className="relative sm:pl-20 animate-fadeIn">
                   
                   {/* Node Dot / Icon for Desktop */}
-                  <div className="hidden sm:flex absolute left-8 -translate-x-1/2 top-5 w-9 h-9 rounded-full bg-[#050507] border-2 border-blue-600 items-center justify-center shadow-md">
+                  <div className="hidden sm:flex absolute left-8 -translate-x-1/2 top-5 w-9 h-9 rounded-full bg-background border-2 border-blue-600 items-center justify-center shadow-md">
                     <IconComponent className="w-4 h-4 text-blue-400" />
                   </div>
 

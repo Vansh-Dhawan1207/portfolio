@@ -44,7 +44,7 @@ export default function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-[#050507]/90 backdrop-blur-md border-b border-slate-800/60 shadow-lg shadow-black/40 py-3.5'
+          ? 'bg-surface/90 backdrop-blur-md border-b border-slate-800/60 shadow-lg shadow-black/40 py-3.5'
           : 'bg-transparent py-5'
       }`}
     >
@@ -126,7 +126,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer Menu */}
       {isOpen && (
-        <div className="md:hidden px-4 pt-3 pb-6 bg-[#050507]/95 backdrop-blur-xl border-b border-slate-800/80 shadow-2xl animate-fadeIn">
+        <div className="md:hidden px-4 pt-3 pb-6 bg-surface/95 backdrop-blur-xl border-b border-slate-800/80 shadow-2xl animate-fadeIn">
           <div className="flex flex-col gap-2 pt-2">
             {navLinks.map((link) => {
               const isActive = activeSection === link.href.substring(1);

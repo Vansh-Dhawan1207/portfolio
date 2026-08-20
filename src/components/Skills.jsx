@@ -95,7 +95,7 @@ const categoryIcons = {
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-24 relative overflow-hidden bg-[#050507] border-b border-slate-900">
+    <section id="skills" className="py-24 relative overflow-hidden bg-background border-b border-slate-900">
       {/* Background glow */}
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[550px] h-[350px] bg-blue-600/5 rounded-full blur-3xl pointer-events-none -z-10" />
 

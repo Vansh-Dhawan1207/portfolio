@@ -32,7 +32,7 @@ function ShieldCheck(props) {
 
 export default function SoftwareThinking() {
   return (
-    <section id="software-thinking" className="py-24 relative overflow-hidden bg-[#050507] border-b border-slate-900">
+    <section id="software-thinking" className="py-24 relative overflow-hidden bg-background border-b border-slate-900">
       {/* Background Accent glow */}
       <div className="absolute top-1/2 right-1/4 w-[450px] h-[250px] bg-blue-600/5 rounded-full blur-3xl pointer-events-none -z-10" />
 

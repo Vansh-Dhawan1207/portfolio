@@ -23,7 +23,7 @@ const learningSteps = [
 
 export default function Goals() {
   return (
-    <section id="goals" className="py-24 relative overflow-hidden bg-[#050507] border-b border-slate-900">
+    <section id="goals" className="py-24 relative overflow-hidden bg-background border-b border-slate-900">
       {/* Background Accent */}
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-96 h-96 bg-blue-600/5 rounded-full blur-3xl pointer-events-none -z-10" />
 

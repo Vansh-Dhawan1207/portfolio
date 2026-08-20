@@ -15,7 +15,7 @@ import Footer from './components/Footer';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#050507] text-slate-200 selection:bg-blue-600/20 selection:text-blue-100">
+    <div className="min-h-screen bg-background text-slate-100 selection:bg-blue-600/20 selection:text-blue-100">
       {/* Sticky Header */}
       <Navbar />
 

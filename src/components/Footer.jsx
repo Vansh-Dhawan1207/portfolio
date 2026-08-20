@@ -9,7 +9,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="border-t border-slate-900 bg-[#050507] relative py-12">
+    <footer className="border-t border-slate-900 bg-background relative py-12">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10">
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
           
@@ -17,7 +17,7 @@ export default function Footer() {
           <div className="flex flex-col items-center md:items-start text-center md:text-left gap-1">
             <div className="flex items-center gap-2 text-white font-bold font-heading">
               <div className="w-5.5 h-5.5 rounded-lg bg-blue-600 p-[1px] flex items-center justify-center">
-                <div className="w-full h-full bg-[#050507] rounded-[5px] flex items-center justify-center">
+                <div className="w-full h-full bg-background rounded-[5px] flex items-center justify-center">
                   <Terminal className="w-2.5 h-2.5 text-blue-500" />
                 </div>
               </div>

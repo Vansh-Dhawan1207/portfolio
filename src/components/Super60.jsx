@@ -4,7 +4,7 @@ import { super60Data } from '../data/portfolio';
 
 export default function Super60() {
   return (
-    <section id="super60" className="py-20 relative overflow-hidden bg-[#050507] border-b border-slate-900">
+    <section id="super60" className="py-20 relative overflow-hidden bg-background border-b border-slate-900">
       {/* Background Accent Grid / Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[480px] h-[280px] bg-blue-600/5 rounded-full blur-3xl pointer-events-none -z-10" />
 
