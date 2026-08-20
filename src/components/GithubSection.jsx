@@ -73,7 +73,7 @@ export default function GithubSection() {
           <div className="lg:col-span-4 flex flex-col gap-6">
             
             {/* Minimal profile badge */}
-            <div className="glass-panel p-6 rounded-2xl border border-slate-850 bg-[#090b11]/70 flex flex-col items-center text-center justify-between flex-1">
+            <div className="glass-panel p-6 rounded-2xl border border-slate-800 bg-[#090b11]/70 flex flex-col items-center text-center justify-between flex-1">
               <div className="space-y-4 w-full">
                 {/* GitHub Logo Header */}
                 <div className="w-12 h-12 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 mx-auto shadow-inner">
@@ -98,7 +98,7 @@ export default function GithubSection() {
             </div>
 
             {/* Language stats card */}
-            <div className="glass-panel p-6 rounded-2xl border border-slate-850 bg-[#090b11]/70 flex-1">
+            <div className="glass-panel p-6 rounded-2xl border border-slate-800 bg-[#090b11]/70 flex-1">
               <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider mb-4 flex items-center gap-1.5">
                 <BarChart2 className="w-3.5 h-3.5 text-blue-500" />
                 <span>Most-Used Languages</span>
@@ -130,7 +130,7 @@ export default function GithubSection() {
           <div className="lg:col-span-8 flex flex-col gap-6 justify-between">
             
             {/* Simulated Contribution Grid */}
-            <div className="glass-panel p-6 rounded-2xl border border-slate-850 bg-[#090b11]/70">
+            <div className="glass-panel p-6 rounded-2xl border border-slate-800 bg-[#090b11]/70">
               <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
                 <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider">
                   // Contributions Calendar Placeholder
@@ -168,7 +168,7 @@ export default function GithubSection() {
 
             {/* Featured Repos */}
             <div className="space-y-4">
-              <h4 className="text-xs font-mono text-slate-450 uppercase tracking-wider px-1">
+              <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider px-1">
                 Featured Repositories
               </h4>
               
@@ -179,7 +179,7 @@ export default function GithubSection() {
                     href={`${personalInfo.github}/${repo.name}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="glass-panel p-5 rounded-2xl border border-slate-850 bg-[#090b11]/70 hover:border-blue-600/35 transition-all duration-200 block group"
+                    className="glass-panel p-5 rounded-2xl border border-slate-800 bg-[#090b11]/70 hover:border-blue-600/35 transition-all duration-200 block group"
                   >
                     <div className="flex items-start justify-between gap-2 mb-2.5">
                       <div className="flex items-center gap-2">
@@ -195,7 +195,7 @@ export default function GithubSection() {
                       {repo.description}
                     </p>
 
-                    <div className="flex items-center justify-between text-[10px] font-mono text-slate-500 pt-3 border-t border-slate-850/60">
+                    <div className="flex items-center justify-between text-[10px] font-mono text-slate-500 pt-3 border-t border-slate-800/60">
                       <div className="flex items-center gap-1.5">
                         <span className={`w-2 h-2 rounded-full ${repo.langColor}`} />
                         <span>{repo.lang}</span>

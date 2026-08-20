@@ -46,7 +46,7 @@ export default function About() {
                 <span>My Journey & Philosophy</span>
               </h3>
 
-              <div className="space-y-5 text-slate-350 text-sm sm:text-base leading-relaxed">
+              <div className="space-y-5 text-slate-300 text-sm sm:text-base leading-relaxed">
                 <p>{aboutMe.paragraph1}</p>
                 <p>{aboutMe.paragraph2}</p>
                 <p>{aboutMe.paragraph3}</p>

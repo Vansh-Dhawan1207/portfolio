@@ -54,7 +54,7 @@ export default function SoftwareThinking() {
         <div className="max-w-5xl mx-auto space-y-12">
           
           {/* Engineering Philosophy Text */}
-          <div className="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-850 text-center max-w-3xl mx-auto bg-[#090b11]/70">
+          <div className="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800 text-center max-w-3xl mx-auto bg-[#090b11]/70">
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-light italic">
               « I believe software engineering is more than writing code. It is about understanding the problem, designing a practical solution, writing maintainable code, testing it, learning from mistakes, and continuously improving the result. »
             </p>
@@ -68,10 +68,10 @@ export default function SoftwareThinking() {
                 <div key={step.title} className="flex flex-col items-center relative">
                   
                   {/* Step Card */}
-                  <div className="w-full flex flex-col items-center p-5 rounded-2xl bg-[#090b11] border border-slate-850 hover:border-blue-600/35 hover:shadow-glow-blue-sm transition-all duration-200 text-center min-h-[145px] justify-between relative group z-10">
+                  <div className="w-full flex flex-col items-center p-5 rounded-2xl bg-[#090b11] border border-slate-800 hover:border-blue-600/35 hover:shadow-glow-blue-sm transition-all duration-200 text-center min-h-[145px] justify-between relative group z-10">
                     <span className="absolute top-2.5 right-3 text-[9px] font-mono text-slate-600 font-semibold group-hover:text-blue-500">0{idx + 1}</span>
                     
-                    <div className="p-3 rounded-xl bg-slate-900 border border-slate-850 text-blue-500 shrink-0 group-hover:scale-105 transition-transform">
+                    <div className="p-3 rounded-xl bg-slate-900 border border-slate-800 text-blue-500 shrink-0 group-hover:scale-105 transition-transform">
                       <StepIcon className="w-5 h-5" />
                     </div>
 

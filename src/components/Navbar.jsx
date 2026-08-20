@@ -72,7 +72,7 @@ export default function Navbar() {
           </a>
 
           {/* Desktop Nav Links */}
-          <nav className="hidden md:flex items-center gap-1 bg-slate-900/40 p-1.5 rounded-full border border-slate-850/60 backdrop-blur-md">
+          <nav className="hidden md:flex items-center gap-1 bg-slate-900/40 p-1.5 rounded-full border border-slate-800/60 backdrop-blur-md">
             {navLinks.map((link) => {
               const isActive = activeSection === link.href.substring(1);
               return (
@@ -86,7 +86,7 @@ export default function Navbar() {
                   className={`px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-all duration-205 ${
                     isActive
                       ? 'bg-blue-600 text-white shadow-sm'
-                      : 'text-slate-350 hover:text-white hover:bg-slate-850/40'
+                      : 'text-slate-400 hover:text-white hover:bg-slate-800/40'
                   }`}
                 >
                   {link.name}
@@ -141,7 +141,7 @@ export default function Navbar() {
                   className={`px-4 py-2.5 rounded-xl text-sm font-semibold tracking-wide transition-colors ${
                     isActive
                       ? 'bg-blue-600/10 text-blue-400 border border-blue-600/25'
-                      : 'text-slate-300 hover:bg-slate-850/60 hover:text-white'
+                      : 'text-slate-300 hover:bg-slate-800/60 hover:text-white'
                   }`}
                 >
                   {link.name}

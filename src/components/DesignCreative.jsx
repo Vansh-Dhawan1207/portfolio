@@ -59,7 +59,7 @@ export default function DesignCreative() {
               <div className="w-12 h-1 bg-blue-600 rounded-full" />
             </div>
 
-            <p className="text-slate-350 text-sm sm:text-base leading-relaxed">
+            <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
               Alongside programming, I enjoy digital design and creative work. My interest in design helps me think about software not only from a technical perspective but also from the user's perspective.
             </p>
 
@@ -68,7 +68,7 @@ export default function DesignCreative() {
               {creativeTags.map((tag) => (
                 <span 
                   key={tag} 
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-850 text-xs text-slate-300 font-mono font-semibold"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-300 font-mono font-semibold"
                 >
                   <Sparkles className="w-3.5 h-3.5 text-blue-500" />
                   <span>{tag}</span>
@@ -87,7 +87,7 @@ export default function DesignCreative() {
               {galleryPlaceholders.map((item, index) => (
                 <div 
                   key={index}
-                  className="glass-panel group overflow-hidden rounded-2xl border border-slate-850 p-6 flex flex-col justify-between min-h-[160px] bg-[#090b11]/80 hover:border-blue-600/35 transition-all duration-300 relative"
+                  className="glass-panel group overflow-hidden rounded-2xl border border-slate-800 p-6 flex flex-col justify-between min-h-[160px] bg-[#090b11]/80 hover:border-blue-600/35 transition-all duration-300 relative"
                 >
                   {/* Subtle color highlight in top right */}
                   <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-blue-600/5 to-transparent rounded-bl-full pointer-events-none group-hover:from-blue-600/10 transition-colors" />
@@ -99,7 +99,7 @@ export default function DesignCreative() {
                     <h3 className="text-sm sm:text-base font-bold text-white group-hover:text-blue-500 transition-colors">
                       {item.title}
                     </h3>
-                    <p className="text-xs text-slate-450 leading-relaxed max-w-[240px]">
+                    <p className="text-xs text-slate-400 leading-relaxed max-w-[240px]">
                       {item.description}
                     </p>
                   </div>

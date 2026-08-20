@@ -34,7 +34,7 @@ export default function Super60() {
                   <h2 className="text-2xl sm:text-3xl font-extrabold font-heading text-white tracking-tight">
                     {super60Data.heading}
                   </h2>
-                  <p className="text-sm font-semibold text-slate-350">
+                  <p className="text-sm font-semibold text-slate-300">
                     {super60Data.badge}
                   </p>
                 </div>
@@ -45,11 +45,11 @@ export default function Super60() {
 
                 {/* Sub-elements illustrating the focus areas */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
-                  <div className="flex items-center gap-2.5 text-xs text-slate-450">
+                  <div className="flex items-center gap-2.5 text-xs text-slate-400">
                     <ShieldCheck className="w-4 h-4 text-blue-500 shrink-0" />
                     <span>Selected Academic Cohort</span>
                   </div>
-                  <div className="flex items-center gap-2.5 text-xs text-slate-450">
+                  <div className="flex items-center gap-2.5 text-xs text-slate-400">
                     <Target className="w-4 h-4 text-blue-500 shrink-0" />
                     <span>Focus on Core Skills & Discipline</span>
                   </div>

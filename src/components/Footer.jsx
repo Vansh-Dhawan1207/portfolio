@@ -34,7 +34,7 @@ export default function Footer() {
           </div>
 
           {/* Code phrase */}
-          <div className="text-xs font-mono text-slate-500 border-l border-r border-slate-850 px-6 py-1 select-none">
+          <div className="text-xs font-mono text-slate-500 border-l border-r border-slate-800 px-6 py-1 select-none">
             Code • Learn • Build • Improve
           </div>
 
@@ -45,7 +45,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="p-2 rounded-xl bg-slate-900 border border-slate-850 text-slate-400 hover:text-white hover:border-slate-700 transition-all"
+              className="p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 hover:text-white hover:border-slate-700 transition-all"
             >
               <GithubIcon className="w-4 h-4" />
             </a>
@@ -55,7 +55,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="p-2 rounded-xl bg-slate-900 border border-slate-850 text-slate-400 hover:text-blue-500 hover:border-slate-700 transition-all"
+              className="p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 hover:text-blue-500 hover:border-slate-700 transition-all"
             >
               <LinkedinIcon className="w-4 h-4" />
             </a>
@@ -63,7 +63,7 @@ export default function Footer() {
             <a
               href={`mailto:${personalInfo.email}`}
               aria-label="Email"
-              className="p-2 rounded-xl bg-slate-900 border border-slate-850 text-slate-400 hover:text-blue-500 hover:border-slate-700 transition-all"
+              className="p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 hover:text-blue-500 hover:border-slate-700 transition-all"
             >
               <Mail className="w-4 h-4" />
             </a>

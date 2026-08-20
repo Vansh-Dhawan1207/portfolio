@@ -120,12 +120,12 @@ export default function Skills() {
             return (
               <div 
                 key={category.name} 
-                className="glass-panel p-6 rounded-2xl border border-slate-850 flex flex-col justify-between"
+                className="glass-panel p-6 rounded-2xl border border-slate-800 flex flex-col justify-between"
               >
                 <div>
                   {/* Category Title */}
                   <div className="flex items-center gap-3 mb-5 pb-3 border-b border-slate-800/40">
-                    <div className="p-2.5 rounded-lg bg-[#0e1324] border border-slate-850 text-blue-500">
+                    <div className="p-2.5 rounded-lg bg-[#0e1324] border border-slate-800 text-blue-500">
                       <CatIcon className="w-4.5 h-4.5" />
                     </div>
                     <h3 className="text-base font-bold font-heading text-white">
@@ -166,7 +166,7 @@ export default function Skills() {
             {Object.keys(TechLogos).map((tech) => (
               <div 
                 key={tech} 
-                className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#090b10] border border-slate-850 text-slate-350 hover:text-white hover:border-blue-600/40 hover:shadow-glow-blue-sm transition-all duration-200"
+                className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#090b10] border border-slate-800 text-slate-300 hover:text-white hover:border-blue-600/40 hover:shadow-glow-blue-sm transition-all duration-200"
               >
                 <span className="text-slate-400 group-hover:text-blue-500">{TechLogos[tech]}</span>
                 <span className="text-xs font-mono font-semibold tracking-wide">{tech}</span>
@@ -185,7 +185,7 @@ export default function Skills() {
           </div>
 
           {/* Flow Blocks */}
-          <div className="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-2 px-4 py-6 bg-[#090b10]/60 border border-slate-850 rounded-2xl">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-2 px-4 py-6 bg-[#090b10]/60 border border-slate-800 rounded-2xl">
             {[
               { title: "Frontend", desc: "User Interfaces" },
               { title: "APIs", desc: "REST Integration" },
@@ -195,7 +195,7 @@ export default function Skills() {
             ].map((step, idx, arr) => (
               <React.Fragment key={step.title}>
                 {/* Step Box */}
-                <div className="flex-1 flex flex-col items-center p-4 rounded-xl bg-slate-900/60 border border-slate-850 text-center w-full max-w-[150px] shadow-sm hover:border-blue-600/20 transition-colors">
+                <div className="flex-1 flex flex-col items-center p-4 rounded-xl bg-slate-900/60 border border-slate-800 text-center w-full max-w-[150px] shadow-sm hover:border-blue-600/20 transition-colors">
                   <span className="text-[10px] font-mono text-blue-500 font-bold mb-1">0{idx + 1}</span>
                   <span className="text-xs font-bold text-white mb-0.5">{step.title}</span>
                   <span className="text-[9px] text-slate-500 font-mono uppercase tracking-wider">{step.desc}</span>

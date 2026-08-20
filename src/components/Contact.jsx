@@ -86,7 +86,7 @@ export default function Contact() {
 
         {/* 1. Resume CTA Card (Section 17) */}
         <div className="max-w-4xl mx-auto mb-16 animate-fadeIn">
-          <div className="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-850 bg-[#090b11]/70 flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div className="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800 bg-[#090b11]/70 flex flex-col sm:flex-row items-center justify-between gap-6">
             <div className="text-center sm:text-left space-y-1.5">
               <h3 className="text-lg font-bold text-white">Want to know more about me?</h3>
               <p className="text-xs text-slate-400">Download or view my complete resume for review.</p>
@@ -108,7 +108,7 @@ export default function Contact() {
                 href={personalInfo.resume}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-slate-200 bg-[#0e1324] border border-slate-850 hover:bg-slate-800 transition-all text-xs"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-slate-200 bg-[#0e1324] border border-slate-800 hover:bg-slate-800 transition-all text-xs"
               >
                 <span>View Resume</span>
                 <ExternalLink className="w-3.5 h-3.5 text-blue-500" />
@@ -124,10 +124,10 @@ export default function Contact() {
           <div className="lg:col-span-5 space-y-5">
             
             {/* Email Card with Copy button */}
-            <div className="glass-panel p-6 rounded-2xl border border-slate-850 bg-[#090b11]/70">
+            <div className="glass-panel p-6 rounded-2xl border border-slate-800 bg-[#090b11]/70">
               <div className="flex items-start justify-between gap-4">
                 <div className="flex items-center gap-3.5">
-                  <div className="p-3 rounded-xl bg-slate-900 border border-slate-850 text-blue-500 shrink-0">
+                  <div className="p-3 rounded-xl bg-slate-900 border border-slate-800 text-blue-500 shrink-0">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
@@ -145,7 +145,7 @@ export default function Contact() {
 
                 <button
                   onClick={handleCopyEmail}
-                  className="p-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-350 hover:text-white border border-slate-850 transition-all cursor-pointer"
+                  className="p-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-all cursor-pointer"
                   title="Copy email to clipboard"
                   aria-label="Copy email"
                 >
@@ -158,7 +158,7 @@ export default function Contact() {
               </div>
 
               {copied && (
-                <p className="text-xs font-mono text-emerald-450 mt-3 flex items-center gap-1.5 animate-fadeIn">
+                <p className="text-xs font-mono text-emerald-500 mt-3 flex items-center gap-1.5 animate-fadeIn">
                   <Check className="w-3.5 h-3.5" />
                   <span>Email copied to clipboard!</span>
                 </p>
@@ -166,9 +166,9 @@ export default function Contact() {
             </div>
 
             {/* Location Card */}
-            <div className="glass-panel p-6 rounded-2xl border border-slate-850 bg-[#090b11]/70">
+            <div className="glass-panel p-6 rounded-2xl border border-slate-800 bg-[#090b11]/70">
               <div className="flex items-center gap-3.5">
-                <div className="p-3 rounded-xl bg-slate-900 border border-slate-850 text-blue-500 shrink-0">
+                <div className="p-3 rounded-xl bg-slate-900 border border-slate-800 text-blue-500 shrink-0">
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
@@ -183,21 +183,19 @@ export default function Contact() {
             </div>
 
             {/* Social Channels */}
-            <div className="glass-panel p-6 rounded-2xl border border-slate-850 bg-[#090b11]/70">
+            <div className="glass-panel p-6 rounded-2xl border border-slate-800 bg-[#090b11]/70">
               <h3 className="text-xs font-mono uppercase tracking-wider text-slate-400 mb-4">
                 Connect on Social Networks
-              </h3>
-
-              <div className="flex flex-col gap-3">
+              </h3>              <div className="flex flex-col gap-3">
                 <a
                   href={personalInfo.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 hover:bg-slate-850 border border-slate-850 transition-all group"
+                  className="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 hover:bg-slate-800 border border-slate-800 transition-all group"
                 >
                   <div className="flex items-center gap-2.5">
                     <GithubIcon className="w-4.5 h-4.5 text-slate-400 group-hover:text-white" />
-                    <span className="text-xs font-bold text-slate-350">GitHub</span>
+                    <span className="text-xs font-bold text-slate-300">GitHub</span>
                   </div>
                   <span className="text-[10px] text-blue-500 font-mono group-hover:translate-x-0.5 transition-transform">
                     View Profile →
@@ -208,11 +206,11 @@ export default function Contact() {
                   href={personalInfo.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 hover:bg-slate-850 border border-slate-850 transition-all group"
+                  className="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 hover:bg-slate-800 border border-slate-800 transition-all group"
                 >
                   <div className="flex items-center gap-2.5">
                     <LinkedinIcon className="w-4.5 h-4.5 text-slate-400 group-hover:text-blue-500" />
-                    <span className="text-xs font-bold text-slate-350">LinkedIn</span>
+                    <span className="text-xs font-bold text-slate-300">LinkedIn</span>
                   </div>
                   <span className="text-[10px] text-blue-500 font-mono group-hover:translate-x-0.5 transition-transform">
                     Connect →
@@ -225,7 +223,7 @@ export default function Contact() {
 
           {/* Right Column: Contact Form (7 cols) */}
           <div className="lg:col-span-7">
-            <div className="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-850 bg-[#090b11]/70 relative">
+            <div className="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800 bg-[#090b11]/70 relative">
               
               <h3 className="text-base sm:text-lg font-bold font-heading text-white mb-1.5 flex items-center gap-2">
                 <Send className="w-4 h-4 text-blue-500" />
@@ -248,7 +246,7 @@ export default function Contact() {
                   </p>
                   <button
                     onClick={() => setIsSubmitted(false)}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold text-white bg-slate-850 hover:bg-slate-800 border border-slate-800 transition-all cursor-pointer"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold text-white bg-slate-800 hover:bg-slate-700 border border-slate-700 transition-all cursor-pointer"
                   >
                     <span>Send Another Message</span>
                   </button>
@@ -264,7 +262,7 @@ export default function Contact() {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label htmlFor="name" className="block text-xs font-mono text-slate-350 mb-1.5">
+                      <label htmlFor="name" className="block text-xs font-mono text-slate-300 mb-1.5">
                         Your Name *
                       </label>
                       <input
@@ -275,12 +273,12 @@ export default function Contact() {
                         value={formData.name}
                         onChange={handleChange}
                         placeholder="e.g. Sarah Jenkins"
-                        className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-850 text-white placeholder-slate-650 text-xs focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all"
+                        className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-white placeholder-slate-650 text-xs focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all"
                       />
                     </div>
 
                     <div>
-                      <label htmlFor="email" className="block text-xs font-mono text-slate-355 mb-1.5">
+                      <label htmlFor="email" className="block text-xs font-mono text-slate-300 mb-1.5">
                         Your Email *
                       </label>
                       <input
@@ -291,13 +289,13 @@ export default function Contact() {
                         value={formData.email}
                         onChange={handleChange}
                         placeholder="e.g. sarah@example.com"
-                        className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-850 text-white placeholder-slate-655 text-xs focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all"
+                        className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-white placeholder-slate-655 text-xs focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label htmlFor="subject" className="block text-xs font-mono text-slate-350 mb-1.5">
+                    <label htmlFor="subject" className="block text-xs font-mono text-slate-300 mb-1.5">
                       Subject
                     </label>
                     <input
@@ -307,12 +305,12 @@ export default function Contact() {
                       value={formData.subject}
                       onChange={handleChange}
                       placeholder="e.g. Internship Opportunity / Project Collaboration"
-                      className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-850 text-white placeholder-slate-650 text-xs focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all"
+                      className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-white placeholder-slate-650 text-xs focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all"
                     />
                   </div>
 
                   <div>
-                    <label htmlFor="message" className="block text-xs font-mono text-slate-350 mb-1.5">
+                    <label htmlFor="message" className="block text-xs font-mono text-slate-300 mb-1.5">
                       Message *
                     </label>
                     <textarea
@@ -323,7 +321,7 @@ export default function Contact() {
                       value={formData.message}
                       onChange={handleChange}
                       placeholder="Write your message here..."
-                      className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-850 text-white placeholder-slate-650 text-xs focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all resize-y"
+                      className="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-white placeholder-slate-650 text-xs focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all resize-y"
                     />
                   </div>
 

@@ -53,8 +53,8 @@ export default function Education() {
                     <IconComponent className="w-4 h-4 text-blue-400" />
                   </div>
 
-                  {/* Card */}
-                  <div className="glass-panel glass-panel-hover p-6 sm:p-7 rounded-2xl border border-slate-850">
+                   {/* Card */}
+                  <div className="glass-panel glass-panel-hover p-6 sm:p-7 rounded-2xl border border-slate-800">
                     
                     {/* Top Meta Info */}
                     <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
@@ -78,7 +78,7 @@ export default function Education() {
 
                     {/* Institution & Location */}
                     <div className="flex flex-wrap items-center gap-2.5 text-xs text-slate-400 mb-4">
-                      <span className="font-semibold text-slate-350">{edu.institution}</span>
+                      <span className="font-semibold text-slate-300">{edu.institution}</span>
                       {edu.location && (
                         <span className="inline-flex items-center gap-1 text-slate-500 font-mono">
                           <MapPin className="w-3.5 h-3.5" />

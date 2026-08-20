@@ -37,7 +37,7 @@ export default function Projects() {
           {projectsData.map((project) => (
             <article
               key={project.id}
-              className="glass-panel glass-panel-hover rounded-2xl overflow-hidden border border-slate-850 flex flex-col group transition-all duration-300 bg-[#090b11]"
+              className="glass-panel glass-panel-hover rounded-2xl overflow-hidden border border-slate-800 flex flex-col group transition-all duration-300 bg-[#090b11]"
             >
               {/* Image Preview Container */}
               <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
@@ -73,11 +73,11 @@ export default function Projects() {
 
                 <div>
                   {/* Tech Stack Badges */}
-                  <div className="flex flex-wrap gap-1.5 mb-5 pb-4 border-b border-slate-850/60">
+                  <div className="flex flex-wrap gap-1.5 mb-5 pb-4 border-b border-slate-800/60">
                     {project.tech.map((techItem) => (
                       <span
                         key={techItem}
-                        className="px-2 py-0.5 rounded-md bg-[#0e1324] border border-slate-850 text-[10px] font-mono font-medium text-slate-350"
+                        className="px-2 py-0.5 rounded-md bg-[#0e1324] border border-slate-800 text-[10px] font-mono font-medium text-slate-300"
                       >
                         {techItem}
                       </span>
