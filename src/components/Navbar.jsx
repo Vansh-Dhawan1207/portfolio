@@ -57,17 +57,11 @@ export default function Navbar() {
               e.preventDefault();
               handleLinkClick('#hero');
             }}
-            className="group flex items-center gap-2.5 text-lg font-bold tracking-tight text-white focus:outline-none"
+            className="group flex items-center text-lg font-bold tracking-tight text-white focus:outline-none"
             aria-label="Go to top"
           >
-            <div className="w-9 h-9 rounded-xl bg-blue-600 p-[1px] shadow-glow-blue-sm">
-              <div className="w-full h-full bg-[#0d0f17] rounded-[11px] flex items-center justify-center group-hover:bg-transparent transition-colors duration-300">
-                <Terminal className="w-4 h-4 text-blue-500 group-hover:text-white transition-colors" />
-              </div>
-            </div>
-            <span className="font-heading tracking-wide">
-              {personalInfo.name.split(' ')[0]}
-              <span className="text-blue-500">.dev</span>
+            <span className="font-heading tracking-wide hover:text-blue-500 transition-colors duration-200">
+              {personalInfo.name}
             </span>
           </a>
 

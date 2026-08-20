@@ -15,12 +15,7 @@ export default function Footer() {
           
           {/* Brand & Subtitle */}
           <div className="flex flex-col items-center md:items-start text-center md:text-left gap-1">
-            <div className="flex items-center gap-2 text-white font-bold font-heading">
-              <div className="w-5.5 h-5.5 rounded-lg bg-blue-600 p-[1px] flex items-center justify-center">
-                <div className="w-full h-full bg-background rounded-[5px] flex items-center justify-center">
-                  <Terminal className="w-2.5 h-2.5 text-blue-500" />
-                </div>
-              </div>
+            <div className="flex items-center text-white font-bold font-heading">
               <span className="text-sm tracking-wide">
                 {personalInfo.name}
               </span>
