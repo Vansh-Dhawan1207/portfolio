@@ -10,6 +10,7 @@ import { GithubIcon } from './Icons';
 import { projectsData } from '../data/portfolio';
 
 export default function Projects() {
+  if (!projectsData || projectsData.length === 0) return null;
   return (
     <section id="projects" className="py-24 relative overflow-hidden">
       {/* Background Accent */}

@@ -7,7 +7,9 @@ import {
   Target, 
   Zap, 
   GraduationCap, 
-  CheckCircle2 
+  CheckCircle2,
+  Award,
+  Trophy
 } from 'lucide-react';
 import { personalInfo, aboutMe } from '../data/portfolio';
 
@@ -15,6 +17,8 @@ const iconMap = {
   Code2: Code2,
   Zap: Zap,
   GraduationCap: GraduationCap,
+  Award: Award,
+  Trophy: Trophy,
 };
 
 export default function About() {

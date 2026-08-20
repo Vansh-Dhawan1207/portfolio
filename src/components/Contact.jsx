@@ -7,7 +7,8 @@ import {
   MapPin, 
   MessageSquare, 
   Sparkles,
-  AlertCircle
+  AlertCircle,
+  Phone
 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
 import { personalInfo } from '../data/portfolio';
@@ -129,6 +130,28 @@ export default function Contact() {
                 </p>
               )}
             </div>
+
+            {/* Phone Card */}
+            {personalInfo.phone && (
+              <div className="glass-panel p-6 rounded-2xl border border-slate-800/80">
+                <div className="flex items-center gap-3.5">
+                  <div className="p-3 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-400">
+                    <Phone className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h3 className="text-xs font-mono uppercase tracking-wider text-slate-400">
+                      Phone Number
+                    </h3>
+                    <a
+                      href={`tel:${personalInfo.phone}`}
+                      className="text-sm font-semibold text-white hover:text-cyan-400 transition-colors"
+                    >
+                      {personalInfo.phone}
+                    </a>
+                  </div>
+                </div>
+              </div>
+            )}
 
             {/* Location & Status Card */}
             <div className="glass-panel p-6 rounded-2xl border border-slate-800/80 space-y-4">
