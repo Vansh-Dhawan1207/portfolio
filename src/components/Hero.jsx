@@ -2,12 +2,13 @@ import React from 'react';
 import { 
   ArrowRight, 
   FileDown, 
-  Mail, 
   Sparkles, 
   MapPin, 
-  GraduationCap 
+  GraduationCap, 
+  Terminal,
+  Code
 } from 'lucide-react';
-import { GithubIcon, LinkedinIcon } from './Icons';
+import { GithubIcon } from './Icons';
 import { personalInfo } from '../data/portfolio';
 
 export default function Hero() {
@@ -21,122 +22,159 @@ export default function Hero() {
   return (
     <section 
       id="hero" 
-      className="relative min-h-[92vh] flex items-center justify-center pt-24 pb-16 overflow-hidden bg-grid-pattern bg-radial-glow"
+      className="relative min-h-screen flex items-center justify-center pt-28 pb-20 overflow-hidden bg-grid-pattern bg-radial-glow"
     >
-      {/* Ambient background glow orbs */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[350px] bg-indigo-600/15 rounded-full blur-3xl pointer-events-none -z-10" />
-      <div className="absolute top-1/3 left-1/4 w-[350px] h-[250px] bg-cyan-500/10 rounded-full blur-3xl pointer-events-none -z-10" />
+      {/* Background glow elements */}
+      <div className="absolute top-1/4 left-1/4 w-[380px] h-[380px] bg-blue-600/5 rounded-full blur-3xl pointer-events-none -z-10" />
+      <div className="absolute bottom-1/3 right-1/4 w-[280px] h-[280px] bg-blue-600/5 rounded-full blur-3xl pointer-events-none -z-10" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        <div className="flex flex-col items-center text-center max-w-4xl mx-auto">
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10 w-full z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           
-          {/* Status Badge */}
-          {personalInfo.availableForHire && (
-            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-emerald-950/60 border border-emerald-500/30 text-emerald-400 text-xs sm:text-sm font-medium mb-8 backdrop-blur-md animate-float">
-              <span className="relative flex h-2.5 w-2.5">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
-              </span>
-              <span>Available for Internships & Full-Time Roles</span>
-            </div>
-          )}
-
-          {/* Greeting & Name */}
-          <div className="space-y-4 mb-6">
-            <p className="text-cyan-400 font-mono text-sm sm:text-base tracking-wider uppercase font-semibold flex items-center justify-center gap-2">
-              <Sparkles className="w-4 h-4 text-cyan-400 inline" />
-              <span>Hi, I'm</span>
-            </p>
+          {/* Left Column: Text & CTAs (7 cols) */}
+          <div className="lg:col-span-7 flex flex-col items-start text-left space-y-6 animate-fadeIn">
             
-            <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold font-heading text-white tracking-tight leading-[1.1]">
-              <span className="text-white">{personalInfo.name}</span>
-            </h1>
-
-            <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold text-slate-300">
-              <span className="text-gradient font-heading">{personalInfo.role}</span>
-            </h2>
-          </div>
-
-          {/* Short Introduction */}
-          <p className="text-base sm:text-lg text-slate-400 max-w-2xl leading-relaxed mb-8">
-            {personalInfo.tagline}
-          </p>
-
-          {/* Location & University chips */}
-          <div className="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm text-slate-400 mb-10">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-800/60 border border-slate-700/60">
-              <GraduationCap className="w-4 h-4 text-indigo-400" />
-              <span>{personalInfo.college}</span>
+            {/* Super 60 Badge */}
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-950/40 border border-blue-500/30 text-blue-400 text-xs font-mono font-semibold backdrop-blur-md">
+              <Sparkles className="w-3.5 h-3.5 text-blue-400" />
+              <span>{personalInfo.highlight}</span>
             </div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-800/60 border border-slate-700/60">
-              <MapPin className="w-4 h-4 text-cyan-400" />
-              <span>{personalInfo.location}</span>
+
+            {/* Greeting & Name */}
+            <div className="space-y-3">
+              <h1 className="text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white leading-none">
+                {personalInfo.name}
+              </h1>
+              <p className="text-lg sm:text-xl font-mono text-blue-500 font-semibold tracking-wide flex items-center gap-2">
+                <Terminal className="w-4 h-4 inline" />
+                <span>{personalInfo.role}</span>
+              </p>
             </div>
-          </div>
 
-          {/* Action Buttons */}
-          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mb-12 w-full max-w-md">
-            {/* View Projects */}
-            <button
-              onClick={() => scrollToSection('projects')}
-              className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 shadow-lg shadow-indigo-600/25 hover:shadow-indigo-600/40 transition-all duration-200 group text-sm sm:text-base cursor-pointer"
-            >
-              <span>View Projects</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-            </button>
+            {/* Main Tagline & Secondary Statement */}
+            <div className="space-y-4 max-w-2xl">
+              <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-light">
+                {personalInfo.tagline}
+              </p>
+              <p className="text-sm font-mono text-slate-500 border-l-2 border-blue-600/60 pl-3.5 py-0.5">
+                « {personalInfo.taglineSecondary} »
+              </p>
+            </div>
 
-            {/* Download Resume */}
-            <a
-              href={personalInfo.resume}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-slate-200 bg-slate-800/90 hover:bg-slate-700/90 border border-slate-700 hover:border-slate-500 transition-all duration-200 shadow-sm text-sm sm:text-base group"
-            >
-              <FileDown className="w-4 h-4 text-cyan-400 group-hover:scale-110 transition-transform" />
-              <span>Resume</span>
-            </a>
+            {/* Location & SVIET Chips */}
+            <div className="flex flex-wrap items-center gap-2.5 pt-2">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[#0e1324]/50 border border-slate-800 text-xs text-slate-400 font-mono">
+                <GraduationCap className="w-3.5 h-3.5 text-blue-500" />
+                <span>SVIET Banur</span>
+              </div>
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[#0e1324]/50 border border-slate-800 text-xs text-slate-400 font-mono">
+                <MapPin className="w-3.5 h-3.5 text-blue-500" />
+                <span>{personalInfo.location}</span>
+              </div>
+            </div>
 
-            {/* Contact Me */}
-            <button
-              onClick={() => scrollToSection('contact')}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-slate-300 hover:text-white bg-transparent hover:bg-slate-800/50 border border-slate-700/70 hover:border-slate-600 transition-all duration-200 text-sm sm:text-base cursor-pointer"
-            >
-              <Mail className="w-4 h-4 text-indigo-400" />
-              <span>Contact Me</span>
-            </button>
-          </div>
+            {/* Action Buttons & Links */}
+            <div className="flex flex-wrap items-center gap-4 pt-4 w-full sm:w-auto">
+              {/* View Projects */}
+              <button
+                onClick={() => scrollToSection('projects')}
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-white bg-blue-600 hover:bg-blue-500 shadow-lg shadow-blue-600/15 hover:shadow-blue-600/25 transition-all duration-200 group text-sm cursor-pointer"
+              >
+                <span>View My Projects</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </button>
 
-          {/* Social Links */}
-          <div className="flex items-center gap-4">
-            <span className="text-xs font-mono uppercase tracking-widest text-slate-500">Connect:</span>
-            <div className="flex items-center gap-2">
+              {/* Download Resume */}
+              <a
+                href={personalInfo.resume}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-slate-200 bg-[#0e1324]/50 hover:bg-slate-800/60 border border-slate-800 hover:border-slate-700 transition-all duration-200 text-sm group"
+              >
+                <FileDown className="w-4 h-4 text-blue-500 group-hover:scale-110 transition-transform" />
+                <span>Download Resume</span>
+              </a>
+
+              {/* GitHub secondary link */}
               <a
                 href={personalInfo.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="GitHub Profile"
-                className="p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-400 hover:text-white hover:border-slate-700 hover:bg-slate-800 transition-all duration-200 shadow-sm group"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-1 py-2 text-xs font-mono text-slate-455 hover:text-white transition-colors duration-200 sm:ml-2 group"
               >
-                <GithubIcon className="w-5 h-5 group-hover:scale-110 transition-transform" />
+                <GithubIcon className="w-4 h-4 mr-1 text-slate-500 group-hover:text-white" />
+                <span>GitHub</span>
+                <span className="group-hover:translate-x-0.5 transition-transform">→</span>
               </a>
+            </div>
 
-              <a
-                href={personalInfo.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn Profile"
-                className="p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-400 hover:text-white hover:border-slate-700 hover:bg-slate-800 transition-all duration-200 shadow-sm group"
-              >
-                <LinkedinIcon className="w-5 h-5 text-blue-400 group-hover:scale-110 transition-transform" />
-              </a>
+          </div>
 
-              <a
-                href={`mailto:${personalInfo.email}`}
-                aria-label="Send Email"
-                className="p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-400 hover:text-white hover:border-slate-700 hover:bg-slate-800 transition-all duration-200 shadow-sm group"
-              >
-                <Mail className="w-5 h-5 text-cyan-400 group-hover:scale-110 transition-transform" />
-              </a>
+          {/* Right Column: Profile Image Layout (5 cols) */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-end animate-fadeIn select-none">
+            <div className="relative w-full max-w-[340px] aspect-square rounded-2xl p-[1px] bg-gradient-to-tr from-blue-600/60 to-slate-800 shadow-2xl shadow-blue-900/10 group">
+              
+              {/* Outer floating ornament */}
+              <div className="absolute -top-3 -right-3 w-8 h-8 rounded-lg bg-slate-900 border border-blue-600/40 flex items-center justify-center text-blue-500 shadow-md shadow-blue-500/5 animate-float">
+                <Code className="w-4 h-4" />
+              </div>
+
+              <div className="absolute -bottom-3 -left-3 px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-[10px] font-mono text-slate-400 flex items-center gap-1.5 shadow-md">
+                <span className="w-1.5 h-1.5 rounded-full bg-blue-500 animate-ping"></span>
+                <span>Active Learner</span>
+              </div>
+
+              {/* Profile Card Body */}
+              <div className="w-full h-full rounded-2xl bg-[#090b10] overflow-hidden flex flex-col items-center justify-center p-6 border border-slate-800 relative">
+                
+                {/* Simulated IDE / Card interface */}
+                <div className="absolute top-0 left-0 right-0 h-8 bg-slate-900/60 border-b border-slate-800/40 px-3 flex items-center justify-between">
+                  <div className="flex gap-1.5">
+                    <span className="w-2.5 h-2.5 rounded-full bg-slate-800"></span>
+                    <span className="w-2.5 h-2.5 rounded-full bg-slate-800"></span>
+                    <span className="w-2.5 h-2.5 rounded-full bg-slate-800"></span>
+                  </div>
+                  <span className="text-[10px] font-mono text-slate-500">profile.jsx</span>
+                </div>
+
+                {/* Styled Professional Avatar Graphic */}
+                <div className="w-40 h-40 rounded-full bg-[#111520] border-2 border-slate-800/80 flex items-center justify-center overflow-hidden mb-4 mt-4 shadow-inner relative group-hover:border-blue-600/40 transition-all duration-300">
+                  <svg 
+                    viewBox="0 0 100 100" 
+                    fill="none" 
+                    xmlns="http://www.w3.org/2000/svg" 
+                    className="w-28 h-28 text-slate-500 mt-4 group-hover:scale-105 transition-transform duration-500"
+                  >
+                    <path 
+                      d="M50 50C59.3888 50 67 42.3888 67 33C67 23.6112 59.3888 16 50 16C40.6112 16 33 23.6112 33 33C33 42.3888 40.6112 50 50 50Z" 
+                      fill="url(#avatar-grad)" 
+                    />
+                    <path 
+                      d="M74.9 76.5C70.6 65.5 61 58 50 58C39 58 29.4 65.5 25.1 76.5C23.6 80.2 26.3 84 30.3 84H69.7C73.7 84 76.4 80.2 74.9 76.5Z" 
+                      fill="url(#avatar-grad-body)" 
+                    />
+                    <defs>
+                      <linearGradient id="avatar-grad" x1="50" y1="16" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+                        <stop stopColor="#e2e8f0" />
+                        <stop offset="1" stopColor="#94a3b8" />
+                      </linearGradient>
+                      <linearGradient id="avatar-grad-body" x1="50" y1="58" x2="50" y2="84" gradientUnits="userSpaceOnUse">
+                        <stop stopColor="#0066ff" stopOpacity="0.4" />
+                        <stop offset="1" stopColor="#0066ff" stopOpacity="0.1" />
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                  {/* Floating particles */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-blue-600/5 to-transparent pointer-events-none" />
+                </div>
+
+                <div className="text-center">
+                  <h3 className="text-sm font-bold text-slate-200 tracking-wide">Vansh Dhawan</h3>
+                  <p className="text-[10px] font-mono text-slate-500 mt-0.5">CSE Student • Builder</p>
+                </div>
+
+              </div>
+
             </div>
           </div>
 

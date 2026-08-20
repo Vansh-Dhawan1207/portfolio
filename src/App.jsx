@@ -2,16 +2,20 @@ import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
+import Super60 from './components/Super60';
+import Education from './components/Education';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
-import Education from './components/Education';
-import Achievements from './components/Achievements';
+import SoftwareThinking from './components/SoftwareThinking';
+import DesignCreative from './components/DesignCreative';
+import Goals from './components/Goals';
+import GithubSection from './components/GithubSection';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#0a0f1d] text-slate-100 selection:bg-cyan-500/20 selection:text-cyan-200">
+    <div className="min-h-screen bg-[#050507] text-slate-200 selection:bg-blue-600/20 selection:text-blue-100">
       {/* Sticky Header */}
       <Navbar />
 
@@ -19,10 +23,14 @@ export default function App() {
       <main id="main-content">
         <Hero />
         <About />
+        <Super60 />
+        <Education />
         <Skills />
         <Projects />
-        <Education />
-        <Achievements />
+        <SoftwareThinking />
+        <DesignCreative />
+        <Goals />
+        <GithubSection />
         <Contact />
       </main>
 

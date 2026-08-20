@@ -9,64 +9,64 @@
   }
   
   body {
-    background-color: #0a0f1d;
-    color: #f1f5f9;
+    background-color: #050507;
+    color: #e2e8f0;
   }
 
   /* Custom subtle scrollbar */
   ::-webkit-scrollbar {
-    width: 8px;
+    width: 6px;
   }
   ::-webkit-scrollbar-track {
-    background: #0a0f1d;
+    background: #050507;
   }
   ::-webkit-scrollbar-thumb {
-    background: #1e293b;
-    border-radius: 4px;
+    background: #121726;
+    border-radius: 3px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #334155;
+    background: #1c243a;
   }
 }
 
 @layer utilities {
   .glass-panel {
-    background: rgba(17, 25, 46, 0.7);
+    background: rgba(10, 13, 22, 0.7);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.04);
   }
   
   .glass-panel-hover {
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   }
   .glass-panel-hover:hover {
-    background: rgba(22, 34, 61, 0.85);
-    border-color: rgba(99, 102, 241, 0.35);
-    transform: translateY(-3px);
-    box-shadow: 0 12px 30px -10px rgba(59, 130, 246, 0.15);
+    background: rgba(14, 19, 32, 0.85);
+    border-color: rgba(0, 102, 255, 0.35);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px -12px rgba(0, 102, 255, 0.25);
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, #60a5fa 0%, #a855f7 50%, #06b6d4 100%);
+    background: linear-gradient(135deg, #ffffff 30%, #bfdbfe 70%, #0066ff 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
   .text-gradient-cyan {
-    background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+    background: linear-gradient(135deg, #60a5fa 0%, #0066ff 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
   .bg-grid-pattern {
-    background-size: 32px 32px;
+    background-size: 40px 40px;
     background-image: 
-      linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      linear-gradient(to right, rgba(255, 255, 255, 0.012) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.012) 1px, transparent 1px);
   }
 
   .bg-radial-glow {
-    background: radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.15) 0%, rgba(6, 182, 212, 0.05) 45%, transparent 70%);
+    background: radial-gradient(circle at 50% 0%, rgba(0, 102, 255, 0.06) 0%, rgba(0, 102, 255, 0.01) 60%, transparent 85%);
   }
 }
