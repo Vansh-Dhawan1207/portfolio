@@ -43,7 +43,7 @@ export default function Hero() {
             {/* Greeting & Name */}
             <div className="space-y-3">
               <h1 className="text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white leading-none">
-                I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 via-indigo-400 to-cyan-400 drop-shadow-sm">{personalInfo.name}</span>
+                I'm <span className="bg-clip-text bg-gradient-to-r from-blue-500 via-indigo-400 to-cyan-400 drop-shadow-sm">{personalInfo.name}</span>
               </h1>
               <p className="text-lg sm:text-xl font-mono text-blue-400 font-semibold tracking-wide flex items-center gap-2">
                 <Terminal className="w-4 h-4 inline text-cyan-400" />
