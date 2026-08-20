@@ -6,7 +6,7 @@
 
 export const personalInfo = {
   name: "Vansh Dhawan",
-  role: "Computer Science Engineering Student",
+  role: "CSE Student · Full-Stack Developer · Designer",
   tagline: "Aspiring Software Engineer and Full-Stack Developer passionate about building practical solutions, solving problems, and continuously improving through technology.",
   taglineSecondary: "Dedicated to learning. Motivated to build. Inspired to grow.",
   highlight: "SUPER 60 — Selected Student",
